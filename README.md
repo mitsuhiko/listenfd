@@ -48,5 +48,5 @@ No more connection resets.
 
 - [Documentation](https://docs.rs/listenfd/)
 - [Issue Tracker](https://github.com/mitsuhiko/listenfd/issues)
-- [Examples](https://github.com/mitsuhiko/listenfd/tree/main/examples)
-- License: [Apache-2.0](https://github.com/mitsuhiko/listenfd/blob/main/LICENSE)
+- [Examples](https://github.com/mitsuhiko/listenfd/tree/master/examples)
+- License: [Apache-2.0](https://github.com/mitsuhiko/listenfd/blob/master/LICENSE)
