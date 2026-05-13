@@ -10,9 +10,14 @@ readme = "README.md"
 license = "Apache-2.0"
 edition = "2018"
 
+[features]
+default = ["linux", "windows"]
+linux = ["dep:libc"]
+windows = ["dep:uuid", "dep:winapi"]
+
 [target."cfg(not(windows))".dependencies]
-libc = "0.2.40"
+libc = { version = "0.2.40",  optional = true}
 
 [target."cfg(windows)".dependencies]
-uuid = "1.0.0"
-winapi = { version = "0.3.4", features = ["winsock2", "processthreadsapi"] }
+uuid = { version = "1.0.0", optional = true }
+winapi = { version = "0.3.4", features = ["winsock2", "processthreadsapi"], optional = true }
